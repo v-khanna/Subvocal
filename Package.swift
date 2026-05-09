@@ -21,13 +21,11 @@ let package = Package(
                 .swiftLanguageMode(.v5)
             ]
         ),
-        .testTarget(
-            name: "SubvocalTests",
-            dependencies: ["Subvocal"],
-            path: "Tests/SubvocalTests",
-            swiftSettings: [
-                .swiftLanguageMode(.v5)
-            ]
-        ),
+        // Tests require Xcode — uncomment when available
+        // .testTarget(
+        //     name: "SubvocalTests",
+        //     dependencies: ["Subvocal"],
+        //     path: "Tests/SubvocalTests"
+        // ),
     ]
 )
